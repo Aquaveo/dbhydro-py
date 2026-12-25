@@ -27,13 +27,13 @@ pip install dbhydro-py
 For DataFrame functionality (recommended for data analysis):
 
 ```bash
-pip install dbhydro-py[pandas]
+pip install "dbhydro-py[pandas]"
 ```
 
 For development:
 
 ```bash
-pip install dbhydro-py[dev]
+pip install "dbhydro-py[dev]"
 ```
 
 ## Quick Start
